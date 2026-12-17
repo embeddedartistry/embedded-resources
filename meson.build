@@ -32,7 +32,7 @@ if get_option('enable-werror') == true
 endif
 
 if get_option('enable-pedantic-error') == true
-	add_project_arguments('-pedantic-error', language : ['cpp', 'c'])
+	add_project_arguments('-pedantic-errors', language : ['cpp', 'c'])
 endif
 
 ###############
